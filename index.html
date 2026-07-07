@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Jalaltheen's  Electronics and Communication Engineering student portfolio with embedded systems, semiconductor, electronics, and IoT projects."
+    />
+    <meta
+      name="keywords"
+      content="Electronics and Communication Engineering, Embedded Systems, Semiconductor, IoT, Portfolio, Jalaltheen"
+    />
+    <meta property="og:title" content="Jalaltheen | ECE Portfolio" />
+    <meta
+      property="og:description"
+      content=" portfolio for an Electronics and Communication Engineering student."
+    />
+    <meta property="og:type" content="website" />
+    <title>Jalaltheen | Electronics & Communication Engineering student</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="loading-screen" id="loadingScreen" aria-hidden="true">
+      <div class="loading-screen__ring"></div>
+      <span>Initializing portfolio</span>
+    </div>
+
+    <div class="spotlight" aria-hidden="true"></div>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+    <canvas id="particleCanvas" aria-hidden="true"></canvas>
+
+    <header class="site-header" id="siteHeader">
+      <nav class="nav shell">
+        <a class="brand" href="#home" aria-label="Jalaltheen home">
+          <span class="brand__mark">J</span>
+          <span class="brand__text">Jalaltheen</span>
+        </a>
+        <button
+          class="nav__toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav__panel" id="navPanel">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#timeline">Timeline</a>
+          <a href="#certificates">Certificates</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero__grid shell">
+          <div class="hero__copy" data-aos="fade-up">
+            <span class="eyebrow"
+              >Electronics • Embedded Systems • Semiconductors</span
+            >
+            <h1>Jalaltheen</h1>
+            <p class="hero__typing"><span id="typingRole"></span></p>
+            <p class="hero__summary">
+              A premium digital portfolio shaped around embedded innovation,
+              semiconductor curiosity, and a clean engineering mindset.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#projects">View Projects</a>
+              <a class="btn btn--ghost" href="assets/resume/resume.pdf" download
+                >Download Resume</a
+              >
+              <a
+                class="btn btn--ghost"
+                href="assets/resume/resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                >View Resume</a
+              >
+            </div>
+            <div class="hero__meta">
+              <div><strong>ECE</strong><span>Student</span></div>
+              <div><strong>Embedded</strong><span>Focused</span></div>
+              <div><strong>Semiconductor</strong><span>Aspirant</span></div>
+            </div>
+          </div>
+
+          <div class="hero__visual" data-aos="fade-left">
+            <div class="hero-card hero-card--portrait" data-tilt>
+              <img
+                src="assets/images/profile.jpeg"
+                alt="Portrait of Jalaltheen"
+                class="hero-card__image"
+              />
+              <div class="hero-card__badge">
+                <span class="pulse"></span> Ready for embedded and semiconductor
+                opportunities
+              </div>
+            </div>
+            <div class="hero-card hero-card--stats" data-tilt>
+              <div class="stat">
+                <span class="stat__value">12+</span
+                ><span class="stat__label">Core topics tracked</span>
+              </div>
+              <div class="stat">
+                <span class="stat__value">4</span
+                ><span class="stat__label">Featured projects</span>
+              </div>
+              <div class="stat">
+                <span class="stat__value">6</span
+                ><span class="stat__label">Certificate highlights</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <a
+          class="scroll-down"
+          href="#about"
+          aria-label="Scroll to about section"
+          ><span></span><span>Scroll Down</span></a
+        >
+      </section>
+
+      <section class="section section--alt" id="about">
+        <div class="shell">
+          <div class="section-heading" data-aos="fade-up">
+            <span class="eyebrow">About</span>
+            <h2>
+              Professional foundation for embedded and semiconductor careers
+            </h2>
+          </div>
+          <div class="about-grid">
+            <div
+              class="about-card about-card--image"
+              data-aos="fade-right"
+              data-tilt
+            >
+              <img
+                src="assets/images/profile.jpeg"
+                alt="Jalaltheen profile image"
+              />
+            </div>
+            <div class="about-card about-card--copy" data-aos="fade-left">
+              <p>
+                I’m an Electronics and Communication Engineering student
+                passionate about Embedded Systems, Semiconductor Technology,
+                IoT, and Electronics.
+              </p>
+              <p>
+                I enjoy building real-world projects, learning new technologies,
+                and preparing for Embedded Systems and Semiconductor careers.
+              </p>
+              <p>
+                Currently improving my skills in C, Python, Electronics, ESP32,
+                Arduino, and Digital Systems.
+              </p>
+              <div class="about-highlights">
+                <div class="mini-card">
+                  <i class="fa-solid fa-microchip"></i
+                  ><span>Hardware-minded</span>
+                </div>
+                <div class="mini-card">
+                  <i class="fa-solid fa-bolt"></i><span>Project-driven</span>
+                </div>
+                <div class="mini-card">
+                  <i class="fa-solid fa-satellite-dish"></i
+                  ><span>Industry-ready focus</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="shell">
+          <div class="section-heading" data-aos="fade-up">
+            <span class="eyebrow">Skills</span>
+            <h2>Core capabilities with a futuristic presentation</h2>
+          </div>
+          <div class="skills-grid">
+            <article class="skill-card" data-aos="zoom-in" data-tilt>
+              <div class="skill-card__icon">
+                <i class="fa-solid fa-microchip"></i>
+              </div>
+              <h3>Embedded Systems</h3>
+              <div class="skill-bar"><span data-level="88"></span></div>
+            </article>
+            <article class="skill-card" data-aos="zoom-in" data-tilt>
+              <div class="skill-card__icon">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+              </div>
+              <h3>Electronics</h3>
+              <div class="skill-bar"><span data-level="90"></span></div>
+            </article>
+            <article class="skill-card" data-aos="zoom-in" data-tilt>
+              <div class="skill-card__icon">
+                <i class="fa-solid fa-microchip"></i>
+              </div>
+              <h3>Semiconductor Basics</h3>
+              <div class="skill-bar"><span data-level="72"></span></div>
+            </article>
+            <article class="skill-card" data-aos="zoom-in" data-tilt>
+              <div class="skill-card__icon">
+                <i class="fa-solid fa-code"></i>
+              </div>
+              <h3>C Programming</h3>
+              <div class="skill-bar"><span data-level="82"></span></div>
+            </article>
+            <article class="skill-card" data-aos="zoom-in" data-tilt>
+              <div class="skill-card__icon">
+                <i class="fa-brands fa-python"></i>
+              </div>
+              <h3>Python</h3>
+              <div class="skill-bar"><span data-level="78"></span></div>
+            </article>
+            <article class="skill-card" data-aos="zoom-in" data-tilt>
+              <div class="skill-card__icon">
+                <i class="fa-solid fa-wifi"></i>
+              </div>
+              <h3>ESP32</h3>
+              <div class="skill-bar"><span data-level="86"></span></div>
+            </article>
+            <article class="skill-card" data-aos="zoom-in" data-tilt>
+              <div class="skill-card__icon">
+                <i class="fa-solid fa-robot"></i>
+              </div>
+              <h3>Arduino</h3>
+              <div class="skill-bar"><span data-level="84"></span></div>
+            </article>
+            <article class="skill-card" data-aos="zoom-in" data-tilt>
+              <div class="skill-card__icon">
+                <i class="fa-solid fa-network-wired"></i>
+              </div>
+              <h3>IoT</h3>
+              <div class="skill-bar"><span data-level="79"></span></div>
+            </article>
+            <article class="skill-card" data-aos="zoom-in" data-tilt>
+              <div class="skill-card__icon">
+                <i class="fa-brands fa-html5"></i>
+              </div>
+              <h3>HTML</h3>
+              <div class="skill-bar"><span data-level="92"></span></div>
+            </article>
+            <article class="skill-card" data-aos="zoom-in" data-tilt>
+              <div class="skill-card__icon">
+                <i class="fa-brands fa-css3-alt"></i>
+              </div>
+              <h3>CSS</h3>
+              <div class="skill-bar"><span data-level="90"></span></div>
+            </article>
+            <article class="skill-card" data-aos="zoom-in" data-tilt>
+              <div class="skill-card__icon">
+                <i class="fa-brands fa-js"></i>
+              </div>
+              <h3>JavaScript</h3>
+              <div class="skill-bar"><span data-level="84"></span></div>
+            </article>
+            <article class="skill-card" data-aos="zoom-in" data-tilt>
+              <div class="skill-card__icon">
+                <i class="fa-brands fa-git-alt"></i>
+              </div>
+              <h3>Git / VS Code</h3>
+              <div class="skill-bar"><span data-level="88"></span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="projects">
+        <div class="shell">
+          <div class="section-heading" data-aos="fade-up">
+            <span class="eyebrow">Projects</span>
+            <h2>project cards</h2>
+          </div>
+          <div class="projects-grid">
+            <article class="project-card" data-aos="fade-up">
+              <div class="project-media">
+                <img
+                  src="assets/images/accident-detection.jpeg"
+                  alt="Smart Accident Detection Platform illustration"
+                  class="project-card__image"
+                />
+                <div class="project-overlay">
+                  Smart Accident Detection Platform
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-topline">
+                  <h3>Smart Accident Detection Platform</h3>
+                  <button
+                    class="btn btn--small btn-secondary js-toggle-details"
+                    aria-expanded="false"
+                  >
+                    View Details
+                  </button>
+                </div>
+
+                <div class="project-details">
+                  <span class="eyebrow">IoT Safety System</span>
+                  <p>
+                    An IoT-based Smart Accident Detection Platform built using
+                    ESP32 that detects accidents using multiple sensors,
+                    retrieves the accident location through GPS, and
+                    automatically sends an SOS alert using GSM to emergency
+                    contacts. The project focuses on improving road safety and
+                    reducing emergency response time.
+                  </p>
+                  <ul class="project-features">
+                    <li>Real-time accident detection</li>
+                    <li>GPS location tracking</li>
+                    <li>Automatic SOS alert</li>
+                    <li>GSM emergency notification</li>
+                  </ul>
+                  <div class="tag-row tags">
+                    <span>ESP32</span><span>GPS Module</span
+                    ><span>GSM Module</span><span>Accelerometer</span
+                    ><span>MQ Sensors</span><span>Embedded C</span
+                    ><span>IoT</span>
+                  </div>
+                  <div class="project-actions">
+                    <button
+                      class="btn btn--small btn--primary js-demo"
+                      type="button"
+                      data-title="Smart Accident Detection Platform"
+                      data-description="An IoT-based Smart Accident Detection Platform built using ESP32 that detects accidents using multiple sensors, retrieves the accident location through GPS, and automatically sends an SOS alert using GSM to emergency contacts."
+                      data-image="assets/images/accident-detection.jpeg"
+                    >
+                      photo view
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-aos="fade-up">
+              <div class="project-media">
+                <img
+                  src="assets/images/night-light.jpeg"
+                  alt="Automatic Night Light using LDR and BJT illustration"
+                  class="project-card__image"
+                />
+                <div class="project-overlay">
+                  Automatic Night Light using LDR and BJT
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-topline">
+                  <h3>Automatic Night Light using LDR and BJT</h3>
+                  <button
+                    class="btn btn--small btn-secondary js-toggle-details"
+                    aria-expanded="false"
+                  >
+                    View Details
+                  </button>
+                </div>
+
+                <div class="project-details">
+                  <span class="eyebrow">Embedded Electronics</span>
+                  <p>
+                    A smart lighting system that automatically switches lights
+                    ON during darkness and OFF during daylight using an LDR
+                    sensor and a BJT transistor. This project demonstrates
+                    practical transistor switching, sensor interfacing, and
+                    energy-efficient automation for homes and street lighting.
+                  </p>
+                  <ul class="project-features">
+                    <li>Automatic day and night detection</li>
+                    <li>Energy-efficient lighting</li>
+                    <li>LDR-based light sensing</li>
+                    <li>Simple, reliable control circuit</li>
+                  </ul>
+                  <div class="tag-row tags">
+                    <span>LDR Sensor</span><span>BJT Transistor</span
+                    ><span>Resistors</span><span>LED</span
+                    ><span>Power Supply</span><span>Embedded Electronics</span>
+                  </div>
+                  <div class="project-actions">
+                    <button
+                      class="btn btn--small btn--primary js-demo"
+                      type="button"
+                      data-title="Automatic Night Light using LDR and BJT"
+                      data-description="A practical transistor-based lighting system that uses ambient light sensing for efficient and reliable automatic switching."
+                      data-image="assets/images/night-light.jpeg"
+                    >
+                      photo view
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" data-aos="fade-up">
+              <div class="project-media">
+                <img
+                  src="assets/images/railway-safety.jpeg"
+                  alt="AI-Powered Smart Railway Platform Safety System illustration"
+                  class="project-card__image"
+                />
+                <div class="project-overlay">
+                  Smart Railway Platform Safety System
+                </div>
+              </div>
+              <div class="project-body">
+                <div class="project-topline">
+                  <h3>AI-Powered Smart Railway Platform Safety System</h3>
+                  <button
+                    class="btn btn--small btn-secondary js-toggle-details"
+                    aria-expanded="false"
+                  >
+                    View Details
+                  </button>
+                </div>
+
+                <div class="project-details">
+                  <span class="eyebrow">IoT + Safety Automation</span>
+                  <p>
+                    A smart railway platform safety system inspired by Japan's
+                    advanced railway technology. The system monitors platform
+                    safety using ESP32 and sensors to detect passengers near the
+                    platform edge, identify approaching trains, and
+                    automatically activate warning lights, buzzers, and
+                    real-time alerts to improve passenger safety.
+                  </p>
+                  <ul class="project-features">
+                    <li>Platform edge detection</li>
+                    <li>Train arrival detection</li>
+                    <li>Passenger safety monitoring</li>
+                    <li>Real-time notifications</li>
+                  </ul>
+                  <div class="tag-row tags">
+                    <span>ESP32</span><span>Ultrasonic Sensor</span
+                    ><span>IR Sensor</span><span>Buzzer</span><span>LED</span
+                    ><span>Wi-Fi</span><span>Embedded C</span><span>IoT</span>
+                  </div>
+                  <div class="project-actions">
+                    <button
+                      class="btn btn--small btn--primary js-demo"
+                      type="button"
+                      data-title="AI-Powered Smart Railway Platform Safety System"
+                      data-description="A smart railway platform safety system inspired by Japan's advanced railway technology, using ESP32 and sensors to detect passengers near the platform edge and activate warning lights, buzzers, and real-time alerts."
+                      data-image="assets/images/railway-safety.jpeg"
+                    >
+                      Photo View
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="timeline">
+        <div class="shell">
+          <div class="section-heading" data-aos="fade-up">
+            <span class="eyebrow">Timeline</span>
+            <h2>A focused engineering journey</h2>
+          </div>
+          <div class="timeline">
+            <div class="timeline__item" data-aos="fade-up">
+              <div class="timeline__year">2024</div>
+              <div class="timeline__content">Started ECE</div>
+            </div>
+            <div class="timeline__item" data-aos="fade-up">
+              <div class="timeline__year">Next</div>
+              <div class="timeline__content">Learning Programming</div>
+            </div>
+            <div class="timeline__item" data-aos="fade-up">
+              <div class="timeline__year">Next</div>
+              <div class="timeline__content">Electronics</div>
+            </div>
+            <div class="timeline__item" data-aos="fade-up">
+              <div class="timeline__year">Next</div>
+              <div class="timeline__content">Embedded Systems</div>
+            </div>
+            <div class="timeline__item" data-aos="fade-up">
+              <div class="timeline__year">Next</div>
+              <div class="timeline__content">Internships</div>
+            </div>
+            <div class="timeline__item" data-aos="fade-up">
+              <div class="timeline__year">Goal</div>
+              <div class="timeline__content">Semiconductor Engineer Goal</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="certificates">
+        <div class="shell">
+          <div class="section-heading" data-aos="fade-up">
+            <span class="eyebrow">Certificates</span>
+            <h2>Certificate cards</h2>
+          </div>
+          <div class="certificate-grid">
+            <article class="certificate-card" data-aos="fade-up" data-tilt>
+              <img
+                src="assets/images/certificate-python-performance.jpeg"
+                alt="Python best performance certificate"
+              />
+              <div class="certificate-card__body">
+                <h3>Python</h3>
+                <p>Best performance recognition in Python.</p>
+              </div>
+            </article>
+            <article class="certificate-card" data-aos="fade-up" data-tilt>
+              <img
+                src="assets/images/certificate-advanced-diploma.jpeg"
+                alt="Advanced diploma certificate"
+              />
+              <div class="certificate-card__body">
+                <h3>c,c++,pyhton</h3>
+                <p>Advanced diploma certificate.</p>
+              </div>
+            </article>
+            <article class="certificate-card" data-aos="fade-up" data-tilt>
+              <img
+                src="assets/images/certificate-project.jpeg"
+                alt="Project certificate"
+              />
+              <div class="certificate-card__body">
+                <h3>Smart railway platform</h3>
+                <p>Project certificate of smart railway platform 1st prize</p>
+              </div>
+            </article>
+            <article class="certificate-card" data-aos="fade-up" data-tilt>
+              <img
+                src="assets/images/certificate-python-quiz.jpeg"
+                alt="Python quiz certificate"
+              />
+              <div class="certificate-card__body">
+                <h3>Python Quiz</h3>
+                <p>Competition and quiz-based learning proof.</p>
+              </div>
+            </article>
+            <article class="certificate-card" data-aos="fade-up" data-tilt>
+              <img
+                src="assets/images/certificate-ppt.jpeg"
+                alt="Presentation certificate"
+              />
+              <div class="certificate-card__body">
+                <h3>paper Presentation</h3>
+                <p>Presentation and technology-oriented achievement.</p>
+              </div>
+            </article>
+            <article class="certificate-card" data-aos="fade-up" data-tilt>
+              <img
+                src="assets/images/certificate of nptl.jpeg"
+                alt="Additional project certificate"
+              />
+              <div class="certificate-card__body">
+                <h3>NPTEL</h3>
+                <p>CMOS Digital VLSI course</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="tech-stack">
+        <div class="shell">
+          <div class="section-heading" data-aos="fade-up">
+            <span class="eyebrow">Tech Stack</span>
+            <h2>Tools and platforms in the workflow</h2>
+          </div>
+          <div class="tech-grid">
+            <div class="tech-chip" data-aos="fade-up" data-tilt>
+              <i class="fa-solid fa-code"></i><span>C</span>
+            </div>
+            <div class="tech-chip" data-aos="fade-up" data-tilt>
+              <i class="fa-brands fa-python"></i><span>Python</span>
+            </div>
+            <div class="tech-chip" data-aos="fade-up" data-tilt>
+              <i class="fa-brands fa-html5"></i><span>HTML</span>
+            </div>
+            <div class="tech-chip" data-aos="fade-up" data-tilt>
+              <i class="fa-brands fa-css3-alt"></i><span>CSS</span>
+            </div>
+            <div class="tech-chip" data-aos="fade-up" data-tilt>
+              <i class="fa-brands fa-js"></i><span>JavaScript</span>
+            </div>
+            <div class="tech-chip" data-aos="fade-up" data-tilt>
+              <i class="fa-solid fa-wifi"></i><span>ESP32</span>
+            </div>
+            <div class="tech-chip" data-aos="fade-up" data-tilt>
+              <i class="fa-solid fa-robot"></i><span>Arduino</span>
+            </div>
+            <div class="tech-chip" data-aos="fade-up" data-tilt>
+              <i class="fa-brands fa-git-alt"></i><span>Git</span>
+            </div>
+            <div class="tech-chip" data-aos="fade-up" data-tilt>
+              <i class="fa-solid fa-code-branch"></i><span>VS Code</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="contact">
+        <div class="shell">
+          <div class="section-heading" data-aos="fade-up">
+            <span class="eyebrow">Contact</span>
+          </div>
+          <div class="contact-grid">
+            <div class="contact-details" data-aos="fade-right">
+              <a class="contact-item" href="co\jalaltheen00@gmail.com"
+                ><i class="fa-solid fa-envelope"></i>
+                <div>
+                  <span>Email</span><strong>jalaltheen00@gmail.com</strong>
+                </div></a
+              >
+              <a
+                class="contact-item"
+                href="https://www.linkedin.com/in/jalal-theen-2a3824339/"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><i class="fa-brands fa-linkedin"></i>
+                <div>
+                  <span>LinkedIn</span><strong>Open profile search</strong>
+                </div></a
+              >
+              <a
+                class="contact-item"
+                href="https://github.com/jalal2201"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><i class="fa-brands fa-github"></i>
+                <div>
+                  <span>GitHub</span><strong>Open repository search</strong>
+                </div></a
+              >
+              <div class="contact-item contact-item--static">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <span>Location</span><strong>Coimbatore India</strong>
+                </div>
+              </div>
+              <a class="contact-item" href="tel:+916369512841">
+                <i class="fa-solid fa-phone"></i>
+                <div><span>Phone</span><strong>+91 6369512841</strong></div></a
+              >
+            </div>
+            <form
+              class="contact-form"
+              id="contactForm"
+              action="https://api.web3forms.com/submit"
+              method="POST"
+              data-aos="fade-left"
+            >
+              <input type="hidden" name="access_key" value="a72df23e-3129-427f-bcd1-3c7a4d6f5da7" />
+              <div class="field-row">
+                <label
+                  ><span>Name</span><input type="text" name="name" required
+                /></label>
+                <label
+                  ><span>Email</span><input type="email" name="email" required
+                /></label>
+              </div>
+              <label
+                ><span>Subject</span><input type="text" name="subject" required
+              /></label>
+              <label
+                ><span>Message</span
+                ><textarea name="message" rows="6" required></textarea>
+              </label>
+              <button class="btn btn--primary btn--block" type="submit">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="shell footer__inner">
+        <p>Designed and Developed by Jalaltheen</p>
+        <a href="#home">Back to top</a>
+      </div>
+    </footer>
+
+    <button
+      class="back-to-top"
+      id="backToTop"
+      type="button"
+      aria-label="Back to top"
+    >
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+    <div class="project-modal" id="projectModal" aria-hidden="true">
+      <div class="project-modal__overlay" data-close-modal></div>
+      <div
+        class="project-modal__dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalTitle"
+      >
+        <button
+          class="project-modal__close"
+          type="button"
+          data-close-modal
+          aria-label="Close project demo"
+        >
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="project-modal__media">
+          <img id="modalImage" alt="Project demo preview" />
+        </div>
+        <div class="project-modal__content">
+          <span class="eyebrow">Live Demo Preview</span>
+          <h3 id="modalTitle"></h3>
+          <p id="modalDescription"></p>
+        </div>
+      </div>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.1.0/dist/typed.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
